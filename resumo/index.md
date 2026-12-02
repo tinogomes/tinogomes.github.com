@@ -4,7 +4,7 @@ title: "Resumo"
 ---
 {% include JB/setup %}
 
-**2026** - *Junho* - Comecei uma Pós Graduação em Engenharia de Software com IA Aplicada, pela UNIPDS/Anhanguera; *Agosto* - Saída da Known Decimal; Esperando o que está por vir
+**2026** - *Junho* - Comecei uma Pós Graduação em Engenharia de Software com IA Aplicada, pela UNIPDS/Anhanguera; *Agosto* - Saída da Known Decimal; *Setembro a Novembro* Contrato com a Allcoda/Kashhesh
 
 **2025** - *Maio* - Saída da Subscribe; *Junho* Início na [Known Decimal][knowndecimal]; *Dezembro* - Fomos em família passar Natal e Ano Novo na Disney (que vontade de ficar).
 
